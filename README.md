@@ -5,8 +5,9 @@
 </p>
 <p align="center">
   <a href="https://april-portfolio-pearl.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/esa-prasetio-nugroho-057163a6/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.fiverr.com/sellers/aprilmopstudio"><img alt="Hire me on Fiverr" src="https://img.shields.io/badge/Hire_me_on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"></a>
   <a href="https://twitter.com/aphriellart"><img alt="X / Twitter" src="https://img.shields.io/badge/@aphriellart-000?style=for-the-badge&logo=x&logoColor=white"></a>
-  <img alt="Open to freelance" src="https://img.shields.io/badge/Open_to-freelance-2ea44f?style=for-the-badge">
 </p>
 
 ---
@@ -58,6 +59,6 @@ UI/UX, landing pages, icon sets and fonts, published on Noun Project, Creative F
 
 ## 📫 Let's work together
 
-Got a WhatsApp bot, web app, automation, or Indonesian data problem? Reach me through my **[portfolio](https://april-portfolio-pearl.vercel.app)** or on **[X](https://twitter.com/aphriellart)**.
+Got a WhatsApp bot, web app, automation, or Indonesian data problem? **[Hire me on Fiverr](https://www.fiverr.com/sellers/aprilmopstudio)**, connect on **[LinkedIn](https://www.linkedin.com/in/esa-prasetio-nugroho-057163a6/)**, or see more on my **[portfolio](https://april-portfolio-pearl.vercel.app)**.
 
 <p align="center"><i>⭐ If one of my tools saved you time, a star helps other people find it.</i></p>
